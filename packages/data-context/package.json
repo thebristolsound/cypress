@@ -37,7 +37,7 @@
     "globby": "^11.0.1",
     "graphql": "^15.5.1",
     "isbinaryfile": "^4.0.8",
-    "launch-editor": "2.2.1",
+    "launch-editor": "2.14.1",
     "lodash": "4.17.21",
     "micromatch": "4.0.4",
     "node-machine-id": "1.1.12",
@@ -47,7 +47,7 @@
     "randexp": "0.5.3",
     "randomstring": "1.1.5",
     "semver": "7.3.2",
-    "simple-git": "3.4.0",
+    "simple-git": "3.36.0",
     "stringify-object": "^3.0.0",
     "underscore.string": "^3.3.5",
     "wonka": "^4.0.15"
